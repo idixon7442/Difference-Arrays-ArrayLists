@@ -1,4 +1,4 @@
-In Java, both arrays and ArrayLists let me store a group of values under one name, so I don't need a separate variable for each one. I can loop through them and use or change each value. Even though they do the same basic job, they work in different ways.
+When I first saw arrays and ArrayLists, they looked like the same thing to me. Both hold more than one value at a time, and both let me find a value by its spot number, starting at 0. After writing my program, I saw that the real difference is how they handle change.
 
 An array has a fixed size. When I make it, I have to tell Java how many spots it has, and that number can never change. If I make an array with 4 spots and later need a 5th, I have to make a whole new, bigger array and copy everything over. I use square brackets to put values in and read them out, and I use .length to find the size. Arrays can hold simple types like int directly, which makes them fast and light.
 
