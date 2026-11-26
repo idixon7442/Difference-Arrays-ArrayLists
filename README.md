@@ -1,1 +1,7 @@
-# Difference-Arrays-ArrayLists
+In Java, both arrays and ArrayLists let me store a group of values under one name, so I don't need a separate variable for each one. I can loop through them and use or change each value. Even though they do the same basic job, they work in different ways.
+
+An array has a fixed size. When I make it, I have to tell Java how many spots it has, and that number can never change. If I make an array with 4 spots and later need a 5th, I have to make a whole new, bigger array and copy everything over. I use square brackets to put values in and read them out, and I use .length to find the size. Arrays can hold simple types like int directly, which makes them fast and light.
+
+An ArrayList is more flexible. I don't give it a size at the start. It grows when I add something and shrinks when I remove something. Instead of brackets, I use methods like add(), get(), remove(), and size(). An ArrayList can only hold objects, so for numbers I have to use Integer instead of int. Java handles that switch for me, but it adds a little extra work behind the scenes, so an ArrayList can be a bit slower than an array.
+
+The main difference is that an array is best when I know exactly how many items I'll have and that number won't change. An ArrayList is better when I don't know how many items I'll have, or when I'll be adding and removing them a lot. I think of an array like an egg carton. It has a set number of spots, and I can't add more. An ArrayList is more like a grocery bag. I can keep adding things or take them out, and it makes room. In my program, the array bluey holds 11, 22, 33, and 28 and stays at 4 spots. The ArrayList dooley starts with the same numbers but grows and shrinks as I change it.
